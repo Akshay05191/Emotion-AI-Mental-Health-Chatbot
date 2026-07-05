@@ -50,7 +50,7 @@ This project combines **Facial Emotion Recognition** and an **AI-powered Chatbot
 
 This project was built by:
 
-- Arunprasad M and Team
+-Akshay S, Arunprasad M and Team
 
 
 ## 🌟 Future Scope
